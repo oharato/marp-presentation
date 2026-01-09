@@ -1,0 +1,6 @@
+{
+  "markdown.marp.themes": [
+    "./themes/azusa3.css",
+    "./themes/azusa3c.css"
+  ]
+}
